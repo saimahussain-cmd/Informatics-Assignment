@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reading Journal · Home</title>
+  <link rel="icon" href="images/crest.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/ledger.js"></script>
+</head>
+<body>
+
+  <!-- Link to the original template -->
+  <div class="template-ribbon">
+    <span>This website was built from the <strong>"High Fashion"</strong> template</span>
+    <a class="template-button" href="https://freewebsitetemplates.com/preview/highfashion/index.html" target="_blank">View the original template ↗</a>
+  </div>
+
+  <div id="header">
+    <div class="inner">
+      <a id="logo" href="index.html"><img src="images/crest.png" alt="My Reading Journal logo"><span>My Reading Journal</span></a>
+      <div id="nav">
+        <ul>
+          <li class="current"><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Library</a></li>
+          <li><a href="blog.html">Reviews</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="https://www.webtoons.com/en/" target="_blank">WEBTOON ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="veil">
+      <h1>My Reading Journal</h1>
+      <p>Where I keep track of the manhwa I'm reading, the ones I finished, and the ones I gave up on.</p>
+      <a class="button" href="#tracker">Track your progress</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <h2>Currently Reading</h2>
+    </div>
+    <ul class="book-grid gilded-cards">
+      <li>
+        <img src="images/cover-pendleton.jpg" alt="Miss Pendleton">
+        <h3>Miss Pendleton</h3>
+        <p class="stars">★★★★★</p>
+        <div class="tags"><span>Historical</span><span>Romance</span></div>
+        <div class="progress"><div style="width: 72%"></div></div>
+        <p class="progress-label">72% read</p>
+        <p><a class="wt-link" href="https://www.webtoons.com/en/historical/miss-pendleton/list?title_no=7847" target="_blank">Read on WEBTOON ↗</a></p>
+      </li>
+      <li>
+        <img src="images/cover-princess.jpg" alt="Who Made Me a Princess">
+        <h3>Who Made Me a Princess</h3>
+        <p class="stars">★★★★★</p>
+        <div class="tags"><span>Fantasy</span></div>
+        <div class="progress"><div style="width: 45%"></div></div>
+        <p class="progress-label">45% read</p>
+      </li>
+      <li>
+        <img src="images/cover-villainess.jpg" alt="Death Is the Only Ending for the Villainess">
+        <h3>Death Is the Only Ending for the Villainess</h3>
+        <p class="stars">★★★★☆</p>
+        <div class="tags"><span>Fantasy</span><span>Thriller</span></div>
+        <div class="progress"><div style="width: 30%"></div></div>
+        <p class="progress-label">30% read</p>
+      </li>
+      <li>
+        <img src="images/cover-solo.jpg" alt="Solo Leveling">
+        <h3>Solo Leveling</h3>
+        <p class="stars">★★★★☆</p>
+        <div class="tags"><span>Action</span></div>
+        <div class="progress"><div style="width: 88%"></div></div>
+        <p class="progress-label">88% read</p>
+      </li>
+    </ul>
+    <p class="css-note">Custom CSS: gold-framed cards that lift when you hover over them.</p>
+  </div>
+
+  <!-- My JavaScript function -->
+  <div class="ledger-wrap section" id="tracker">
+    <div class="ledger">
+      <h2>Reading Progress Tracker</h2>
+      <p>Type a title and your chapters to see how far you've read.</p>
+      <div class="fields">
+        <div>
+          <label for="bookTitle">Title</label>
+          <input type="text" id="bookTitle" placeholder="e.g. Miss Pendleton">
+        </div>
+        <div>
+          <label for="chaptersRead">Chapters read</label>
+          <input type="number" id="chaptersRead" placeholder="e.g. 42">
+        </div>
+        <div>
+          <label for="chaptersTotal">Total chapters</label>
+          <input type="number" id="chaptersTotal" placeholder="e.g. 120">
+        </div>
+      </div>
+      <button class="button" type="button" onclick="updateLedger()">Check progress</button>
+      <div id="ledgerBar"><div id="ledgerFill"></div></div>
+      <p id="ledgerMessage">Your progress will show here.</p>
+      <ul id="ledgerList"></ul>
+    </div>
+  </div>
+
+  <div id="footer">
+    <p>© 2026 <strong>Saima Hussain</strong> · Student ID: <strong>26224526</strong></p>
+    <p>Most of what I read is on <a href="https://www.webtoons.com/en/" target="_blank">WEBTOON</a>.</p>
+    <p>Built from the <a href="https://freewebsitetemplates.com/preview/highfashion/index.html" target="_blank">original "High Fashion" template ↗</a></p>
+  </div>
+
+  <!-- Welcome pop-up (only on this page) -->
+  <script>
+    window.onload = function () {
+      setTimeout(function () {
+        alert("Welcome to my reading journal! I'm Saima. Have a look around.");
+      }, 400);
+    };
+  </script>
+</body>
+</html>
